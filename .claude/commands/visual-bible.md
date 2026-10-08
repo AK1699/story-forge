@@ -22,5 +22,12 @@ and makes it specific to this story.
    `style_keywords` (array of ≥3 keywords every image prompt must include),
    `negative_keywords` (array — include the preset's `never` list),
    `source_preset` (the preset's `name`).
+4. If the style preset contains a `direct_address` object (a fourth-wall
+   directive — the subject looks down the lens and addresses the viewer), copy
+   it through verbatim into the visual bible as `direct_address`, and fold its
+   intent into `composition_rules` (eye-level, to-camera framing; subject
+   isolated in shallow focus) and `style_keywords` (e.g. "direct eye contact
+   with viewer", "looking into the lens"). Omit the field entirely for presets
+   that do not declare it.
 
 Output only the JSON file.

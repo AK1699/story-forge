@@ -19,6 +19,16 @@ scene ended in.
    `state_changes`. Vary camera shots and angles purposefully. Where the
    story communicates without words, let it: behaviour, silence, absence,
    symbolism, environmental change.
+   - **Direct address (fourth wall):** if the visual bible contains a
+     `direct_address` directive, every scene (those with `every_scene` true)
+     must realise it. The protagonist's `expression` and `state` acknowledge
+     the viewer per the directive's `gaze`/`performance` (eye contact down the
+     lens, the faint knowing look — never mugging or pointing at the lens), and
+     `camera.angle`/`camera.composition` follow its `framing` (eye-level,
+     subject isolated in shallow focus, the world carrying on behind). This is
+     continuity too: carry the to-camera relationship across scenes, varying
+     the beat (a held glance, a look away and back) rather than repeating one
+     pose. If no `direct_address` directive is present, ignore this.
 3. Captions are part of the plan (write them per scene, as one sequential
    voice): concise, natural when read in sequence, adding emotional or
    narrative information the visual does not already state. Leave `caption`
