@@ -22,9 +22,16 @@ Project directory: $ARGUMENTS
    emotional meaning, per CLAUDE.md), setting, conflict (concrete and modern —
    a real number, object, or unanswered message, not a general sadness),
    metaphor (the borrowed lens, felt not quoted), narrative structure (default
-   to the emotional arc in CLAUDE.md, shaped to the duration), ending mechanism,
-   duration in seconds (from the request, default 60), scene count appropriate
-   to that duration, and pacing.
+   to the emotional arc in CLAUDE.md, shaped to the story), ending mechanism,
+   duration in seconds and scene count — both sized to THIS story, never a
+   fixed default — and pacing. Size duration and scene count to the material's
+   actual scope: honour any explicit duration the request states; when the
+   request is a full narrative or a developed premise, derive both from its
+   real structure — roughly one scene per distinct beat or emotional turn, at
+   ~4–8 seconds of screen time each, so a multi-part story gets the scenes and
+   runtime its structure needs instead of being compressed to fit. Only fall
+   back to ~60 seconds (≈8–10 scenes) when the request is a bare one-line brief
+   with no inherent length. Pacing follows from these.
 5. Write your decisions to `context/creative-direction.json` in the project
    directory as a single JSON object with exactly these keys: `request`,
    `audience`, `theme`, `emotional_tone`, `primary_emotion`,
