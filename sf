@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# story-forge stage launcher. Runs the dependency-free engine with the system
+# python3 (no venv needed — stdlib + HTTP to a local Ollama daemon only).
+exec python3 "$(dirname "$0")/sf_engine.py" "$@"
